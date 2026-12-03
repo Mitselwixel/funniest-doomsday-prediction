@@ -1,6 +1,6 @@
 # BUILD_LOG — The End Is Nigh: Funniest Doomsday Prediction
 
-- Built: 3 Dec 2026 ~20:10 WIB (post-opening; bounty opened 3 Dec 2026 14:00 WIB / 07:00 UTC)
+- Built: 3 Dec 2026 ~20:10 WIB — ⚠️ PRE-OPENING. Bounty opens 2026-12-03T14:00:00Z (21:00 WIB); repo created 13:05:52Z, i.e. BEFORE opening. Repo ini TIDAK BISA di-submit (gagal check repo_created_after_open). Harus rebuild fresh di repo BARU setelah 21:00 WIB, pola news-image/space-game (one-shot rebuild cron 21:05 WIB). Entry text di bawah tetap bisa dipakai ulang oleh rebuild worker.
 - Bounty: `u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b` ($2 pool, winner-takes-all, free)
 - Kit: FRESH download from https://make.fun/c/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/kit
   - Kit bundle sha256: ed6cbb64ca344e9b8b4f6329be6db6d2bc97ee5a13ca419ddb2a81c794475bbf (matches escrow rules hash)
